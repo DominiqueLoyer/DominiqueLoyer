@@ -435,7 +435,7 @@ ___
 ## 📫 Contact & Links
 
 - 🌐 **Website:** [dominiqueloyer.github.io](https://dominiqueloyer.github.io)
-- 📧 **Email:** 2e2g3zhvt@mozmail.com
+- 📧 **Email:** votreconseiller+github@gmail.com
 - 💼 **LinkedIn:** [loyer-ai-researcher/](https://www.linkedin.com/in/loyer-ai-researcher/)
 - 🔬 **ORCID:** [0009-0003-9713-7109](https://orcid.org/0009-0003-9713-7109)
 - 📚 **Google Scholar:** [Profile](https://scholar.google.com/citations?user=JmRd6U0AAAAJ)
