@@ -10,7 +10,7 @@
 
 ---
 *New in 2027 
-PhD Candidate in CS at McGILL (Thesis = sysCRED)
+Actively seeking new direction for my PhD Thesis: sysCRED
 
 **Research Interests:**
 - 🤖 Algorithmic Bureaucracy & Governance
